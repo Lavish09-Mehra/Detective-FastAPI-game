@@ -1,0 +1,12 @@
+[
+    {
+        "detective": "Python",
+        "experience": 3,
+        "specialization": [
+            "Murder cases",
+            "Hunter"
+        ],
+        "country": "XYZ",
+        "id_number": 1
+    }
+]
